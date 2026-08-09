@@ -1,5 +1,7 @@
 # formal-complexity-theory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21857989.svg)](https://doi.org/10.5281/zenodo.21857989)
+
 Lean 4 formalizations in circuit complexity and finite-group representation theory,
 developed as one research program. Everything here builds with zero `sorry`; the public
 theorems check out at the standard axioms (`propext`, `Classical.choice`, `Quot.sound`)
@@ -81,6 +83,11 @@ directory.
 
 Development was AI-assisted (Claude), with every result machine-checked by Lean and
 axioms audited via `#print axioms`.
+
+## Citing
+
+Archived at Zenodo: [DOI 10.5281/zenodo.21857989](https://doi.org/10.5281/zenodo.21857989)
+(v0.1.0). Cite the DOI until an accompanying paper is available.
 
 ## License
 
