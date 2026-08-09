@@ -79,9 +79,8 @@ directory.
 
 ## Provenance
 
-Developed in a private research repository; this public copy is a snapshot of the Lean
-artifacts without the research-notes history. Development was AI-assisted (Claude), with
-every result machine-checked by Lean and axioms audited via `#print axioms`.
+Development was AI-assisted (Claude), with every result machine-checked by Lean and
+axioms audited via `#print axioms`.
 
 ## License
 
